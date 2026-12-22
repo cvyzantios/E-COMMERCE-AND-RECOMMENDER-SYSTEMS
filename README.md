@@ -1,5 +1,5 @@
 # E-COMMERCE-AND-RECOMMENDER-SYSTEMS
-E-COMMERCE-AND-RECOMMENDER-SYSTEMS:Theoretical Study, System Analysis and Practical Implementation (HERMIS MULTISTOR)
+Online Stores and Recommender Systems in the Context of E-Commerce: Theoretical Discussion, Analysis, and Implementation:Theoretical Study, System Analysis and Practical Implementation (HERMIS MULTISTOR)
 
 Project Overview
 
